@@ -5,7 +5,8 @@ modules:
         - atim/starship
         - fuddlesworth/PlasmaZones
       files:
-        - https://repo.vivaldi.com/stable/vivaldi-fedora.repo
+        #- https://repo.vivaldi.com/stable/vivaldi-fedora.repo
+        - vivaldi.repo
         - nordvpn.repo
     install:
       packages:
